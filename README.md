@@ -5,6 +5,8 @@ Upload PDF, TXT, or Markdown files and ask questions about them. Answers are gen
 **Live:** https://rag-doc-qa-six.vercel.app
 **Demo (40S):** https://www.loom.com/share/1f4084e8ccf84ac4aa2748ec1cd7662e
 
+> **v2:** this app was rebuilt as a Python service on LangGraph and Postgres/pgvector, with conversation memory, citations to the page checked in code, a workspace per visitor and a 40-question eval run against both versions. [Repo](https://github.com/Moe2111/rag-doc-qa-langgraph) · [Live](https://rag-doc-qa-langgraph.vercel.app) · [v2 vs v1 results](https://github.com/Moe2111/rag-doc-qa-langgraph/blob/main/evals/RESULTS.md)
+
 
 ![Document Q&A](docs/screenshot.png)
 
